@@ -128,7 +128,7 @@
 | Hasher | |
 | --- | --- |
 | Takes the content of the QRCode and do | QRCode |
-| some calculating/hashing scheme to | |
+| some calculating/hashing scheme to |  Score |
 | generate score/ QRCodePage reference | | 
 
 
