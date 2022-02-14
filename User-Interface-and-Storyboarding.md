@@ -70,6 +70,7 @@ Show all the details of an user's profile and allow user check their scanned cod
 
 - **Actions:**
 [Back](#main-screen)
+[View Scanned Codes](#fragment---view-scanned-qrcode-list)
 
 
 ## Scanner
