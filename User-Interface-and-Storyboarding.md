@@ -74,8 +74,10 @@
 - **Requirements:** 8
 
 - **Actions:**
-[Scan Profile QRCode]()
-[Scan new normal QRCode]()
+[Scan Profile QRCode](#profile-page-screen)
+[Scan new normal QRCode](#create-qr-page-screen)
+[Scan already scanned normal QRCode](#fragment---show-qrcode-score)
+[Scan Login QRCode](#fragment---scanned-login-qrcode)
 
 ## Map
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" height="580" width="320" >
@@ -86,7 +88,7 @@
 - **Requirements:** 18, 19
 
 - **Actions:**
-
+[Back](#main-screen)
 
 ## Scoreboard
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s8.PNG" width="680">
@@ -96,7 +98,8 @@
 - **Requirements:** 4, 7, 11, 17, 20, 21, 22, 23
 
 - **Actions:**
-
+[Back](#main-screen)
+[View user Profile](#profile)
 
 ## QRCodePage
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s9.PNG" width="600">
@@ -106,6 +109,8 @@
 - **Requirements:** 12
 
 - **Actions:**
+[Back](#main-screen)
+[Map](#map)
 
 
 ## Create QR Page Screen
@@ -117,7 +122,10 @@
 - **Requirements:** 1, 8, 9, 24, 25
 
 - **Actions:**
-
+[Add] - Add Current Lat, Lon to the Page
+[Remove] - Remove Currnet Location
+[Gallery](#launch-gallery-to-select-picture)
+[Camera](#launch-camera-to-take-picture)
 
 ## Launch Camera to take picture 
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s11.png" width="320">
@@ -128,6 +136,8 @@
 - **Requirements:** 
 
 - **Actions:**
+[Take a Picture](#create-qr-page-screen)
+
 
 ## Launch Gallery to Select Picture 
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s12.png" width="320">
@@ -137,7 +147,7 @@
 - **Requirements:**
 
 - **Actions:**
-
+[Select a Picture](#create-qr-page-screen)
 
 ## Fragment - Scanned QRCode list action prompt
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f1.PNG">
