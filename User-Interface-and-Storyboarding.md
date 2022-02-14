@@ -8,7 +8,7 @@ Note: The requirement numbers listed below refer to the corresponding numbers in
 - **Description:**
 Create account for first time users or logging in for existing  users
 
-- **Requirements:**
+- **Requirements:** 14, 16
 
 
 - **Actions:**
@@ -36,7 +36,7 @@ Generate a login QRcode for user and allow users to decide their account usernam
 - **Description:**
 scan the login QRcode to login to an account.
 
-- **Requirements:** 14
+- **Requirements:** 14, 16
 
 - **Actions:**
 [Scan login QRCode](#main-screen)
@@ -80,7 +80,7 @@ Show all the details of an user's profile and allow user check their scanned cod
 - **Description:** 
 Scan QRCodes
 
-- **Requirements:** 8
+- **Requirements:** 8, 13, 14, 16
 
 - **Actions:**
     * [Scan Profile QRCode](#profile-page-screen)
