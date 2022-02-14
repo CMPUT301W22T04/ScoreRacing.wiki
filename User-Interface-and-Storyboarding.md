@@ -31,7 +31,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:** 14
 
 - **Actions:**
 [Scan login QRCode](#main-screen)
@@ -125,7 +125,7 @@
 
 - **Description:**
 
-- **Requirements:** 14
+- **Requirements:** 
 
 - **Actions:**
 
