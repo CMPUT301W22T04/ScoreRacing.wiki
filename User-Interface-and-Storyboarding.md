@@ -95,7 +95,7 @@
 
 - **Description:**
 
-- **Requirements:** 4, 7, 11, 17, 20, 21, 22, 23
+- **Requirements:** 4, 11, 17, 20, 21, 22, 23
 
 - **Actions:**
 [Back](#main-screen)
@@ -105,8 +105,9 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s9.PNG" width="600">
 
 - **Description:**
+A page that represent the entry of scanned QRCode. The user can view informations associating to this QRCode, such as its location, score, comments, images, and the usernames of player that have scanned this QRCode. The user can also add images and comments to this page. When the user taps on the Map Icon, a map view showing a location of this QRCode is launched.
 
-- **Requirements:** 12, 27
+- **Requirements:** 11, 12, 27
 
 - **Actions:**
 [Back](#main-screen)
