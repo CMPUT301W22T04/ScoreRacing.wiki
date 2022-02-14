@@ -62,7 +62,7 @@
 - **Requirements:**
 
 - **Actions:**
-[Back](main-screen)
+[Back](#main-screen)
 
 
 ## Scanner
