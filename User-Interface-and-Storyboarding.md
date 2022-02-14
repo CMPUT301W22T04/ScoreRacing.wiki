@@ -19,7 +19,7 @@
 
 - **Description:**
 
-- **Requirements:** 12
+- **Requirements:** 13
 
 - **Actions:**
 [Confirm](#main-screen)
@@ -83,7 +83,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:**18, 19
 
 - **Actions:**
 
@@ -125,7 +125,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:**14
 
 - **Actions:**
 
