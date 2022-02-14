@@ -213,5 +213,5 @@ This fragment allows the user to view the scanned codes of a given profile (them
 - **Requirements:**
 
 - **Actions:**
-[View Page](#qrcodepage)
+[View QR Code Page](#qrcodepage)
 
