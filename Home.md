@@ -1,4 +1,4 @@
-**ScoreRacing CRC**
+**ScoreRacing CRC Cards**
 >
 
 | QR Code / Barcode [Scannable] | |
