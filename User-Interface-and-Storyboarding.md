@@ -83,7 +83,7 @@
 
 - **Description:**
 
-- **Requirements:**18, 19
+- **Requirements:** 18, 19
 
 - **Actions:**
 
@@ -93,7 +93,7 @@
 
 - **Description:**
 
-- **Requirements:**4, 7, 11, 17, 20, 21, 22, 23
+- **Requirements:** 4, 7, 11, 17, 20, 21, 22, 23
 
 - **Actions:**
 
