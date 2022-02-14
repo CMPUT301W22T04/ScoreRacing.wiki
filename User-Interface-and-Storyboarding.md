@@ -3,7 +3,7 @@
  <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" height="580" width="320" >
 
 - **Description:**
-
+Create account for first time users or logging in for existing  users
 
 - **Requirements:**
 
@@ -18,6 +18,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s2.PNG" height="580" width="320" >
 
 - **Description:**
+Generate a login QRcode for user and allow users to decide their account username.
 
 - **Requirements:** 13, 14
 
@@ -30,6 +31,7 @@
 
 
 - **Description:**
+scan the login QRcode to login to an account.
 
 - **Requirements:** 14
 
@@ -41,6 +43,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" height="580" width="320" >
 
 - **Description:**
+Show player's username, profile picture, score and scanned QRCodes. Access to scanner and map
 
 - **Requirements:**  2, 3, 5, 6, 10, 16
 
@@ -58,6 +61,7 @@
 
 
 - **Description:**
+Show all the details of an user's profile and allow user check their scanned codes(jump to Mainscreen).
 
 - **Requirements:** 7, 11, 15, 28
 
@@ -70,6 +74,7 @@
 
 
 - **Description:** 
+Scan QRCodes
 
 - **Requirements:** 8
 
@@ -84,6 +89,7 @@
 
 
 - **Description:**
+Show the map with user's location and all QRcode nearby.
 
 - **Requirements:** 18, 19
 
@@ -94,6 +100,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s8.PNG" width="680">
 
 - **Description:**
+Show game-wide high scores of all players. Show the player's rank in highest scoring, total number and sum of scores of QR codes scanned. Show the player's highest and lowest scoring QRCodes. Search for other players by user name.
 
 - **Requirements:** 4, 11, 17, 20, 21, 22, 23
 
@@ -198,6 +205,7 @@ and give the user the option to view the page for this QRCode or go back to main
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f4.PNG">
 
 - **Description:**
+This fragment allows the user to view the scanned codes of a given profile (themselves or someone else). Clicking on a code’s entry will take the user to that QRCodePage.
 
 - **Requirements:**
 
