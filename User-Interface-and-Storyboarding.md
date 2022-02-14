@@ -165,6 +165,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f2.PNG">
 
 - **Description:**
+Prompt the user whether or not they want to switch the account when scanned the login QRCode
 
 - **Requirements:**
 
