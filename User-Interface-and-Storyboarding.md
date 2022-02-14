@@ -39,7 +39,7 @@ scan the login QRcode to login to an account.
 - **Requirements:** 14, 16
 
 - **Actions:**
-[Scan login QRCode](#main-screen)
+[Scan login QRCode](#fragment---scanned-login-qrcode)
 
 
 ## Main Screen
