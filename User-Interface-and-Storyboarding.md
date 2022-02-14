@@ -1,5 +1,8 @@
 # **ScoreRacing Storyboard**
-## Signup/Login Page (First time only)
+
+Note: The requirement numbers listed refer to the product backlog project, rather than the requirements listed in the project description, since the product backlog provides more detail. 
+
+## Launch Screen (First time only)
  <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" height="580" width="320" >
 
 - **Description:**
@@ -9,7 +12,7 @@ Create account for first time users or logging in for existing  users
 
 
 - **Actions:**
-[Crate Account](#Account-Creation-Screen), 
+[Create Account](#Account-Creation-Screen), 
 [Add Account](#launch-camera-to-scan-qr-code-only-accept-login-qrcode)
 
 
@@ -24,7 +27,7 @@ Generate a login QRcode for user and allow users to decide their account usernam
 
 - **Actions:**
 [Confirm](#main-screen), 
-[Cancel](#signuplogin-page-first-time-only)
+[Cancel](#launch-screen-first-time-only)
 
 ## Launch Camera to Scan QR Code (Only accept Login QRCode) 
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" height="580" width="320" >
