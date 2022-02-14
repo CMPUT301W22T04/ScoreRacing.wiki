@@ -1,10 +1,9 @@
 **ScoreRacing Storyboard**
 
-
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG = 320x580)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s2.PNG)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s6.PNG)
-![Signup/Login Page (First time only) ](https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG)
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s2.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s6.PNG" align="left" height="580" width="320" ></a>
+<a href="url"><img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" align="left" height="580" width="320" ></a>
