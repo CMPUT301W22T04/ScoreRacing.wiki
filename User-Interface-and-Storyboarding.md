@@ -4,9 +4,12 @@
 
 - **Description:**
 
+
 - **Requirements:**
 
+
 - **Actions:**
+[Crate Account](.#Account Creation Screen)
 
 
 
@@ -21,7 +24,7 @@
 
 
 ## Launch Camera to Scan QR Code (Only accept Login QRCode) 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" height="580" width="320" >
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" height="580" width="320" >
 
 
 - **Description:**
@@ -32,7 +35,7 @@
 
 
 ## Main Screen
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" height="580" width="320" >
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" height="580" width="320" >
 
 - **Description:**
 
