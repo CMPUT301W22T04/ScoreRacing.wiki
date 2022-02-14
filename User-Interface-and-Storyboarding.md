@@ -59,7 +59,7 @@
 
 - **Description:**
 
-- **Requirements:** 7, 11, 15
+- **Requirements:** 7, 11, 15, 28
 
 - **Actions:**
 [Back](#main-screen)
@@ -106,7 +106,7 @@
 
 - **Description:**
 
-- **Requirements:** 12
+- **Requirements:** 12, 27
 
 - **Actions:**
 [Back](#main-screen)
@@ -119,7 +119,7 @@
 
 - **Description:**
 
-- **Requirements:** 1, 8, 9, 24, 25
+- **Requirements:** 1, 8, 9, 24, 25, 26
 
 - **Actions:**
 [Add]()
