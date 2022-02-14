@@ -6,7 +6,7 @@ Note: The requirement numbers listed below refer to the corresponding numbers in
  <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" height="580" width="320" >
 
 - **Description:**
-Create account for first time users or logging in for existing  users
+Create account for first time users or add (transfer) account for existing users. If the app has been opened before on this device, the app will instead open the Main Screen on startup.
 
 - **Requirements:** 14, 16
 
