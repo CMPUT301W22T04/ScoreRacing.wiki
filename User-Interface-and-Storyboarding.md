@@ -180,5 +180,5 @@
 - **Requirements:**
 
 - **Actions:**
-[Yes](#main-screen)
-[No](#main-screen)
+[View Page](#qrcodepage)
+[Dismiss](#main-screen)
