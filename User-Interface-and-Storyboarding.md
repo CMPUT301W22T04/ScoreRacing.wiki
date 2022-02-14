@@ -110,7 +110,7 @@ Show game-wide high scores of all players. Show the player's rank in highest sco
 
 - **Actions:**
 [Back](#main-screen), 
-[View user Profile](#profile)
+[View user Profile](#profile-page-screen)
 
 ## QRCodePage
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s9.PNG" width="600">
