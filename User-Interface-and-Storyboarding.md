@@ -176,6 +176,8 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f3.PNG">
 
 - **Description:**
+Launch a fragment to show the score of the QRCode,
+and give the user the option to view the page for this QRCode or go back to main screen
 
 - **Requirements:**
 
