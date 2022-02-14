@@ -59,7 +59,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:** 7, 11
 
 - **Actions:**
 [Back](#main-screen)
