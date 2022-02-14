@@ -42,7 +42,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:**2, 3, 5, 6, 10, 15, 16
 
 - **Actions:**
   * [Tap Profile](#profile-page-screen)
