@@ -194,9 +194,11 @@ and give the user the option to view the page for this QRCode or go back to main
 
 ## Fragment - View Scanned QRCode List
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f4.PNG">
+
 - **Description:**
 
 - **Requirements:**
 
 - **Actions:**
+[View Page](#qrcodepage)
 
