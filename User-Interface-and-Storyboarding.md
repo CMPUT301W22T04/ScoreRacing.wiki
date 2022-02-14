@@ -122,8 +122,8 @@
 - **Requirements:** 1, 8, 9, 24, 25, 26
 
 - **Actions:**
-    * [Add]() - add Lat, Lon position to QR Page
-    * [Remove]() - remove position from this page
+    * [Add](#create-qr-page-screen) - add Lat, Lon position to QR Page
+    * [Remove](#create-qr-page-screen) - remove position from this page
     * [Gallery](#launch-gallery-to-select-picture)
     * [Camera](#launch-camera-to-take-picture)
 
