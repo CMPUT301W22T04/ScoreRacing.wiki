@@ -78,7 +78,12 @@ Show all the details of an user's profile and allow user check their scanned cod
 
 
 - **Description:** 
-Scan QRCodes
+Scan QRCodes. 
+If it's a profile QRCode, launch the profile page.
+If it's a new QRCode, launch QRCode Page Creation Screen.
+If it's a normal QRCode with existing page, show the score and prompt the user to go to page.
+If it's a login QRCode, prompt the user to login.
+
 
 - **Requirements:** 8, 13, 14, 16
 
