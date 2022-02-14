@@ -18,7 +18,7 @@ ScoreRacing CRC
 
 
 
-|Camera | |
+| Camera | |
 | --- | --- |
 | Uses scanner to scan QR code | Scanner |
 | Takes image of QR code location | Imag |
@@ -26,40 +26,40 @@ ScoreRacing CRC
 
 
 
-|Image                                  | |
+| Image | |
 | --- | --- |
-|Produced by Camera        |User/Player |
-|Optional creation by user |Location    |
-|                          |Camera      |
+| Produced by Camera | User/Player |
+| Optional creation by user | Location |
+| | Camera |
 
 
 
-|Score/Point                  | |
+| Score/Point | |
 | --- | --- |
-|Calculated by Hasher |Hasher |
+| Calculated by Hasher | Hasher |
 
 
 
-|Profile                                                     | |
+| Profile | |
 | --- | --- |
-|Username and contact information                |Scoreboard |
-|View Collected QRCode(open up QRCodePage)       |Rank       |
-|View the rank of players                        |QRCodePage |
-|View their own total scores and their own ranks |           |
-|Has QR code representing itself                 |           |
+| Username and contact information | Scoreboard |
+| View Collected QRCode(open up QRCodePage) | Rank |
+| View the rank of players | QRCodePage |
+| View their own total scores and their own ranks | |
+| Has QR code representing itself | |
 
 
 
-|Player/User                                  |                | |
+| Player/User | | 
 | --- | --- |
-|Have account                                 |Account         |
-|Scan QRCode(Record the Hash) and take photos |QRcode          |
-|Add comments to QRCodePage                   |Camera          |
-|Add image to QRCodePage                      |Location        |
-|Share the scanned code location and photo    |QRCodePage      |
-|Remove QRCode from account                   |Comments        |
-|                                             |Image           |
-|                                             |QRCodeGenerator |
+| Have account | Account |
+| Scan QRCode(Record the Hash) and take photos | QRcode |
+| Add comments to QRCodePage | Camera |
+| Add image to QRCodePage | Location |
+| Share the scanned code location and photo | QRCodePage |
+| Remove QRCode from account | Comments |
+| | Image           |
+| | QRCodeGenerator |
 
 
 
@@ -117,29 +117,28 @@ ScoreRacing CRC
 
 
 
-
-|Distance                                             | |
+| Distance | |
 | --- | --- |
-|Represents user’s distance from QR codes |Location   |
-|                                         |Map        |
-|                                         |QRCodePage |
+| Represents user’s distance from QR codes | Location |
+| | Map |
+| | QRCodePage |
 
 
 
-|Hasher                                            | |
+| Hasher | |
 | --- | --- |
-|Takes the content of the QRCode and do    |QRCode |
-|some calculating/hashing scheme to                |
-|generate score/ QRCodePage reference              |
+| Takes the content of the QRCode and do | QRCode |
+| some calculating/hashing scheme to | |
+| generate score/ QRCodePage reference | | 
 
 
 
-|RankCalculator                         | |
+| RankCalculator | |
 | --- | --- |
-|Calculates rank for:       |Score      |
-|  -Highest QR Code score   |Profile    |
-|  -Total QR codes          |Rank       |
-|  -Sum of QR codes         |Scoreboard |
+| Calculates rank for: | Score |
+| -Highest QR Code score | Profile |
+| -Total QR codes | Rank |
+| -Sum of QR codes | Scoreboard |
 
 
 
