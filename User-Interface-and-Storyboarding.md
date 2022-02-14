@@ -148,7 +148,7 @@ When a new QRCode is scanned, the first person that scanned it has the right to 
 - **Description:**
 Lauch the camera so that user can take the picture of the object associates to the QRCode
 
-- **Requirements:** 
+- **Requirements:** 8
 
 - **Actions:**
 [Take a Picture](#create-qr-page-screen)
@@ -160,7 +160,7 @@ Lauch the camera so that user can take the picture of the object associates to t
 - **Description:**
 Launch the image gallery for user to select the image that they want to upload for the QRCode page
 
-- **Requirements:**
+- **Requirements:** 8
 
 - **Actions:**
 [Select a Picture](#create-qr-page-screen)
