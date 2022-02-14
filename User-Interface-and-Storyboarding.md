@@ -157,6 +157,8 @@
 - **Requirements:**
 
 - **Actions:**
+[Select](#qrcodepage)
+[Remove](#main-screen)
 
 
 ## Fragment - Scanned Login QRCode
@@ -167,7 +169,8 @@
 - **Requirements:**
 
 - **Actions:**
-
+[Yes](#main-screen)
+[No](#main-screen)
 
 ## Fragment - Show QRCode Score
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f3.PNG">
@@ -177,3 +180,5 @@
 - **Requirements:**
 
 - **Actions:**
+[Yes](#main-screen)
+[No](#main-screen)
