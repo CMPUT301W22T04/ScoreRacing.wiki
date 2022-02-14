@@ -74,10 +74,10 @@
 - **Requirements:** 8
 
 - **Actions:**
-[Scan Profile QRCode](#profile-page-screen)
-[Scan new normal QRCode](#create-qr-page-screen)
-[Scan already scanned normal QRCode](#fragment---show-qrcode-score)
-[Scan Login QRCode](#fragment---scanned-login-qrcode)
+    * [Scan Profile QRCode](#profile-page-screen)
+    * [Scan new normal QRCode](#create-qr-page-screen)
+    * [Scan already scanned normal QRCode](#fragment---show-qrcode-score)
+    * [Scan Login QRCode](#fragment---scanned-login-qrcode)
 
 ## Map
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" height="580" width="320" >
@@ -122,8 +122,8 @@
 - **Requirements:** 1, 8, 9, 24, 25
 
 - **Actions:**
-[Add] - Add Current Lat, Lon to the Page
-[Remove] - Remove Currnet Location
+[Add]()
+[Remove]()
 [Gallery](#launch-gallery-to-select-picture)
 [Camera](#launch-camera-to-take-picture)
 
