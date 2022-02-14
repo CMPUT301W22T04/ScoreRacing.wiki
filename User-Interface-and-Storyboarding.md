@@ -69,7 +69,7 @@ Show all the details of an user's profile and allow user check their scanned cod
 - **Requirements:** 4, 5, 6, 7, 11, 15, 28
 
 - **Actions:**
-[Back](#main-screen)
+[Back](#main-screen),
 [View Scanned Codes](#fragment---view-scanned-qrcode-list)
 
 
