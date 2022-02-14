@@ -9,7 +9,7 @@ Create account for first time users or logging in for existing  users
 
 
 - **Actions:**
-[Crate Account](#Account-Creation-Screen)
+[Crate Account](#Account-Creation-Screen), 
 [Add Account](#launch-camera-to-scan-qr-code-only-accept-login-qrcode)
 
 
@@ -23,7 +23,7 @@ Generate a login QRcode for user and allow users to decide their account usernam
 - **Requirements:** 13, 14
 
 - **Actions:**
-[Confirm](#main-screen)
+[Confirm](#main-screen), 
 [Cancel](#signuplogin-page-first-time-only)
 
 ## Launch Camera to Scan QR Code (Only accept Login QRCode) 
@@ -105,7 +105,7 @@ Show game-wide high scores of all players. Show the player's rank in highest sco
 - **Requirements:** 4, 11, 17, 20, 21, 22, 23
 
 - **Actions:**
-[Back](#main-screen)
+[Back](#main-screen), 
 [View user Profile](#profile)
 
 ## QRCodePage
@@ -117,7 +117,7 @@ A page that represent the entry of scanned QRCode. The user can view information
 - **Requirements:** 11, 12, 27
 
 - **Actions:**
-[Back](#main-screen)
+[Back](#main-screen), 
 [Map](#map)
 
 
@@ -171,7 +171,7 @@ When the user tapped on the scanned QRCode in the list, they can choose to view 
 - **Requirements:**
 
 - **Actions:**
-[Select](#qrcodepage)
+[Select](#qrcodepage), 
 [Remove](#main-screen)
 
 
@@ -184,7 +184,7 @@ Prompt the user whether or not they want to switch the account when scanned the 
 - **Requirements:**
 
 - **Actions:**
-[Yes](#main-screen)
+[Yes](#main-screen), 
 [No](#main-screen)
 
 ## Fragment - Show QRCode Score
@@ -197,7 +197,7 @@ and give the user the option to view the page for this QRCode or go back to main
 - **Requirements:**
 
 - **Actions:**
-[View Page](#qrcodepage)
+[View Page](#qrcodepage), 
 [Dismiss](#main-screen)
 
 
