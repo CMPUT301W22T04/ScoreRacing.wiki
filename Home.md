@@ -63,57 +63,57 @@ ScoreRacing CRC
 
 
 
-|Owner/Admin                                | |
+| Owner/Admin | |
 | --- | --- |
-|Able to edit/delete QRCodePage |QRCodePage |
-|Able to delete user’s Account  |Account    |
-|                               |Profile    |
+| Able to edit/delete QRCodePage | QRCodePage |
+| Able to delete user’s Account | Account |
+| | Profile |
 
 
 
-|Account                                                | |
+| Account | |
 | --- | --- |
-|Can login using personal QRCode               |QRCode  | 
-|Contain username (owns profile)               |Profile |
-|Manage profile(add/remove QRCode to the list) |        |
+| Can login using personal QRCode | QRCode  | 
+| Contain username (owns profile) | Profile |
+| Manage profile(add/remove QRCode to the list) | |
 
 
 
-|QRCodeGenerator                    | |
+| QRCodeGenerator | |
 | --- | --- |
-|Generates profile QR code |Account |
-|Generates account QR code |Profile |
+| Generates profile QR code | Account |
+| Generates account QR code | Profile |
 
 
 
-|Map                                       | |
+| Map | |
 | --- | --- |
-|See nearby QRCode with Location |Location |
-|Search QRCode with geolocation  |QRcode   |
+| See nearby QRCode with Location | Location |
+| Search QRCode with geolocation | QRcode |
 
 
 
-|Scoreboard                                    | |
+| Scoreboard | |
 | --- | --- |
-|Show user ranking with highscore |Score/Point |
-|Show username                    |User/Player |
-|Search username                  |Profile     |
+| Show user ranking with highscore | Score/Point |
+| Show username | User/Player |
+| Search username | Profile     |
 
 
 
-|Rank                                       | |
+|Rank | |
 | --- | --- |
-|Rank users with Scoreboard |Scoreboard     |
-|                           |User/Player    |
-|                           |RankCalculator |
+| Rank users with Scoreboard | Scoreboard  |
+| | User/Player    |
+| | RankCalculator |
 
 
 
-|Location                                    | |
+|  Location  | |
 | --- | --- |
-|Stores and shares user’s location |Distance |
-|                                  |Map      |        
-|                                  |User     |
+| Stores and shares user’s location | Distance |
+| | Map |        
+| | User |
 
 
 
