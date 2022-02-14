@@ -9,7 +9,8 @@
 
 
 - **Actions:**
-[Crate Account](.#Account Creation Screen)
+[Crate Account](#Account-Creation-Screen)
+[Add Account](#Launch-Camera-to-Scan-QR-Code-(Only-accept-Login-QRCode))
 
 
 
