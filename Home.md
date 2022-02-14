@@ -179,6 +179,3 @@ Database
     - Comments
     - Users scanned
 > 
-
-**ScoreRacing Storyboard**
->
