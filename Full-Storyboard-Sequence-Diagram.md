@@ -1,0 +1,1 @@
+This diagram shows the full storyboard and transitions of the app. It acts as an overview of what is covered in the other UI/storyboarding page.
