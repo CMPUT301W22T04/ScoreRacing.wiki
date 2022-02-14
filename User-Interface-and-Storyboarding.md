@@ -197,7 +197,7 @@ Prompt the user whether or not they want to switch the account when scanned the 
 Launch a fragment to show the score of the QRCode,
 and give the user the option to view the page for this QRCode or go back to main screen
 
-- **Requirements:**
+- **Requirements:** n/a (intermediate step)
 
 - **Actions:**
 [View Page](#qrcodepage), 
