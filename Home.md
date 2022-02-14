@@ -9,7 +9,7 @@ ScoreRacing CRC
 |Gets scored      |            |
 
 | QR Code / Barcode [Scannable] |
-| --- | --- |
+| --- |
 | Store Content | Scanner |
 | Gets scanned | Camera |
 | Gets photo taken |Score |
