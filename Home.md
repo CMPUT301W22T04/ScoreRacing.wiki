@@ -9,10 +9,12 @@ ScoreRacing CRC
 |Gets scored | |
 
 
-|Scanner                                              |
-|Scan code and send to Hasher(get content) |Scannable |
-|                                          |Camera    |
-|                                          |Hasher    |
+
+| Scanner | |
+| --- | --- |
+| Scan code and send to Hasher(get content) | QRCode |
+| | Camera |
+| | Hasher |
 
 
 
