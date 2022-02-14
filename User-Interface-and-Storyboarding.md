@@ -153,6 +153,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f1.PNG">
 
 - **Description:**
+When the user tapped on the scanned QRCode in the list, they can choose to view the page of that QRCode, or remove that QRCode from their scanned list
 
 - **Requirements:**
 
