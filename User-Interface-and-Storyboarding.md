@@ -122,10 +122,10 @@
 - **Requirements:** 1, 8, 9, 24, 25, 26
 
 - **Actions:**
-[Add]()
-[Remove]()
-[Gallery](#launch-gallery-to-select-picture)
-[Camera](#launch-camera-to-take-picture)
+    * [Add]() - add Lat, Lon position to QR Page
+    * [Remove]() - remove position from this page
+    * [Gallery](#launch-gallery-to-select-picture)
+    * [Camera](#launch-camera-to-take-picture)
 
 ## Launch Camera to take picture 
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s11.png" width="320">
