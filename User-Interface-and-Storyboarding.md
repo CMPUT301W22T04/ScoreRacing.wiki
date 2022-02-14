@@ -93,7 +93,7 @@ Scan QRCodes
 
 
 - **Description:**
-Show the map with user's location and all QRcode nearby.
+Show the map with user's location and nearby QR codes. The user can also search for nearby QR codes by interacting with the map (e.g by panning or zooming).
 
 - **Requirements:** 18, 19
 
