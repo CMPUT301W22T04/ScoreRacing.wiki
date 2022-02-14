@@ -19,7 +19,7 @@
 
 - **Description:**
 
-- **Requirements:** 1, 2
+- **Requirements:** 12
 
 - **Actions:**
 [Confirm](#main-screen)
@@ -69,9 +69,9 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s6.PNG" height="580" width="320" >
 
 
-- **Description:**
+- **Description:** 
 
-- **Requirements:**
+- **Requirements:** 8
 
 - **Actions:**
 [Scan Profile QRCode]()
@@ -103,7 +103,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:** 12
 
 - **Actions:**
 
