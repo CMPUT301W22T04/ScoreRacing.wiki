@@ -132,6 +132,7 @@
 
 
 - **Description:**
+Lauch the camera so that user can take the picture of the object associates to the QRCode
 
 - **Requirements:** 
 
@@ -143,6 +144,7 @@
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s12.png" width="320">
 
 - **Description:**
+Launch the image gallery for user to select the image that they want to upload for the QRCode page
 
 - **Requirements:**
 
