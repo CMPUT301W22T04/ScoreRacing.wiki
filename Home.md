@@ -18,10 +18,11 @@ ScoreRacing CRC
 
 
 
-|Camera                                              |
-|Uses scanner to scan QR code          |Scanner      |
-|Takes image of QR code location       |Image        |
-Resize the image to not take up space |User/Player  |
+|Camera | |
+| --- | --- |
+| Uses scanner to scan QR code | Scanner |
+| Takes image of QR code location | Imag |
+| Resize the image to not take up space | User/Player |
 
 
 
