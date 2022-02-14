@@ -210,7 +210,7 @@ and give the user the option to view the page for this QRCode or go back to main
 - **Description:**
 This fragment allows the user to view the scanned codes of a given profile (themselves or someone else). Clicking on a code’s entry will take the user to that QRCodePage.
 
-- **Requirements:**
+- **Requirements:** 11
 
 - **Actions:**
 [View QR Code Page](#qrcodepage)
