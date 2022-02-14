@@ -1,43 +1,155 @@
-**ScoreRacing Storyboard**
-# Signup/Login Page (First time only)
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" align="left" height="580" width="320" ></a>  
- - Actions:  
+# **ScoreRacing Storyboard**
+## Signup/Login Page (First time only)
+ <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" height="580" width="320" >
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
 
 
-# Account Creation Screen 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s2.PNG" align="left" height="580" width="320" ></a>
 
-# Launch Camera to Scan QR Code (Only accept Login QRCode) 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" align="left" height="580" width="320" ></a>
-  
-# Main Screen
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" align="left" height="580" width="320" ></a>
+## Account Creation Screen 
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s2.PNG" height="580" width="320" >
 
-# Profile Page Screen 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG" align="left" height="580" width="320" ></a>
+- **Description:**
 
-# Scanner
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s6.PNG" align="left" height="580" width="320" ></a>
+- **Requirements:**
 
-# Map
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" align="left" height="580" width="320" ></a>
+- **Actions:**
 
-# Scoreboard
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s8.PNG" align="left" width="680"></a>
-  
 
-# QRCodePage
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s9.PNG" align="left" width="600"></a>
+## Launch Camera to Scan QR Code (Only accept Login QRCode) 
+ - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" height="580" width="320" >
 
-# Create QR Page Screen
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s10.png" align="left" width="520"></a>
 
-# Launch Camera to take picture 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s11.png" align="left" width="320"></a>
+- **Description:**
 
-# Launch Gallery to Select Picture 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s12.png" align="left" width="320"></a>
+- **Requirements:**
 
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f1.PNG" align="left"></a>
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f2.PNG" align="left"></a>
- - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f3.PNG" align="left"></a>
+- **Actions:**
+
+
+## Main Screen
+ - <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s4.PNG" height="580" width="320" >
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Profile Page Screen 
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG" height="580" width="320" >
+
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Scanner
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s6.PNG" height="580" width="320" >
+
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Map
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" height="580" width="320" >
+
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Scoreboard
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s8.PNG" width="680">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## QRCodePage
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s9.PNG" width="600">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Create QR Page Screen
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s10.png" width="520">
+
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Launch Camera to take picture 
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s11.png" width="320">
+
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+## Launch Gallery to Select Picture 
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s12.png" width="320">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Fragment - Scanned QRCode list action prompt
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f1.PNG">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Fragment - Scanned Login QRCode
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f2.PNG">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
+
+
+## Fragment - Show QRCode Score
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/f3.PNG">
+
+- **Description:**
+
+- **Requirements:**
+
+- **Actions:**
