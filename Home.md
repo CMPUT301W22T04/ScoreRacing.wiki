@@ -1,17 +1,19 @@
 ScoreRacing CRC
 >
 
-|QR Code / Barcode [Scannable] |
+| |
 | --------------- | ---------- |
-|Store Content    |Scanner     |
-|Gets scanned     |Camera      |
+|    |     |
+|     |      |
 |Gets photo taken |Score       |
 |Gets scored      |            |
 
-| Command | Description |
+| QR Code / Barcode [Scannable] |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Store Content | Scanner |
+| Gets scanned | Camera |
+| Gets photo taken |Score |
+|Gets scored | |
 
 
 |Scanner                                              |
