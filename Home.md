@@ -26,19 +26,22 @@ ScoreRacing CRC
 
 
 
-|Image                                  |
+|Image                                  | |
+| --- | --- |
 |Produced by Camera        |User/Player |
 |Optional creation by user |Location    |
 |                          |Camera      |
 
 
 
-|Score/Point                  |
+|Score/Point                  | |
+| --- | --- |
 |Calculated by Hasher |Hasher |
 
 
 
-|Profile                                                     |
+|Profile                                                     | |
+| --- | --- |
 |Username and contact information                |Scoreboard |
 |View Collected QRCode(open up QRCodePage)       |Rank       |
 |View the rank of players                        |QRCodePage |
@@ -47,7 +50,8 @@ ScoreRacing CRC
 
 
 
-|Player/User                                  |                |
+|Player/User                                  |                | |
+| --- | --- |
 |Have account                                 |Account         |
 |Scan QRCode(Record the Hash) and take photos |QRcode          |
 |Add comments to QRCodePage                   |Camera          |
@@ -59,47 +63,54 @@ ScoreRacing CRC
 
 
 
-|Owner/Admin                                |
+|Owner/Admin                                | |
+| --- | --- |
 |Able to edit/delete QRCodePage |QRCodePage |
 |Able to delete user’s Account  |Account    |
 |                               |Profile    |
 
 
 
-|Account                                                |
+|Account                                                | |
+| --- | --- |
 |Can login using personal QRCode               |QRCode  | 
 |Contain username (owns profile)               |Profile |
 |Manage profile(add/remove QRCode to the list) |        |
 
 
 
-|QRCodeGenerator                    |
+|QRCodeGenerator                    | |
+| --- | --- |
 |Generates profile QR code |Account |
 |Generates account QR code |Profile |
 
 
 
-|Map                                       |
+|Map                                       | |
+| --- | --- |
 |See nearby QRCode with Location |Location |
 |Search QRCode with geolocation  |QRcode   |
 
 
 
-|Scoreboard                                    |
+|Scoreboard                                    | |
+| --- | --- |
 |Show user ranking with highscore |Score/Point |
 |Show username                    |User/Player |
 |Search username                  |Profile     |
 
 
 
-|Rank                                       |
+|Rank                                       | |
+| --- | --- |
 |Rank users with Scoreboard |Scoreboard     |
 |                           |User/Player    |
 |                           |RankCalculator |
 
 
 
-|Location                                    |
+|Location                                    | |
+| --- | --- |
 |Stores and shares user’s location |Distance |
 |                                  |Map      |        
 |                                  |User     |
@@ -107,21 +118,24 @@ ScoreRacing CRC
 
 
 
-|Distance                                             |
+|Distance                                             | |
+| --- | --- |
 |Represents user’s distance from QR codes |Location   |
 |                                         |Map        |
 |                                         |QRCodePage |
 
 
 
-|Hasher                                            |
+|Hasher                                            | |
+| --- | --- |
 |Takes the content of the QRCode and do    |QRCode |
 |some calculating/hashing scheme to                |
 |generate score/ QRCodePage reference              |
 
 
 
-|RankCalculator                         |
+|RankCalculator                         | |
+| --- | --- |
 |Calculates rank for:       |Score      |
 |  -Highest QR Code score   |Profile    |
 |  -Total QR codes          |Rank       |
@@ -129,20 +143,22 @@ ScoreRacing CRC
 
 
 
-|QRCodePage
-|Displays information about scanned QR code          |Location(s)
-|(location, Image, score, comments, username , etc…) |Score
-|                                                    |Image(s)
-|                                                    |Map
-|                                                    |Comment(s)
-|                                                    |Profile(s)
+| QRCodePage | |
+| --- | --- |
+| Displays information about scanned QR code          | Location(s) |
+| (location, Image, score, comments, username , etc…) | Score |
+| | Image(s) |
+| | Map |
+| | Comment(s) |
+| | Profile(s) |
 
 
 
-|Comment                                                                   |
-|Can be added to QRCodePage by user (with associated profile) |QRCodePage  |
-|Can be removed from QRCodePage by (with associated profile)  |Profile     |
-|Can be removed from QRCodePage by admin                                   |
+| Comment | |
+| --- | --- |
+| Can be added to QRCodePage by user (with associated profile) |QRCodePage |
+| Can be removed from QRCodePage by (with associated profile) |Profile |
+| Can be removed from QRCodePage by admin | |
 
 
 
