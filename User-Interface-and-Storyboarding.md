@@ -1,6 +1,6 @@
 # **ScoreRacing Storyboard**
 
-Note: The requirement numbers listed refer to the product backlog project, rather than the requirements listed in the project description, since the product backlog provides more detail. 
+Note: The requirement numbers listed below refer to the corresponding numbers in the product backlog project, rather than the requirements listed in the project description. 
 
 ## Launch Screen (First time only)
  <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s1.PNG" height="580" width="320" >
