@@ -10,7 +10,7 @@
 
 - **Actions:**
 [Crate Account](#Account-Creation-Screen)
-[Add Account](#Launch-Camera-to-Scan-QR-Code-(Only-accept-Login-QRCode))
+[Add Account](#launch-camera-to-scan-qr-code-only-accept-login-qrcode)
 
 
 
@@ -22,7 +22,8 @@
 - **Requirements:** 1, 2
 
 - **Actions:**
-
+[Confirm](#main-screen)
+[Cancel](#signuplogin-page-first-time-only)
 
 ## Launch Camera to Scan QR Code (Only accept Login QRCode) 
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s3.PNG" height="580" width="320" >
@@ -33,6 +34,7 @@
 - **Requirements:**
 
 - **Actions:**
+[Scan login QRCode](#main-screen)
 
 
 ## Main Screen
@@ -43,6 +45,12 @@
 - **Requirements:**
 
 - **Actions:**
+  * [Tap Profile](#profile-page-screen)
+  * [Tap Camera Icon](#scanner)
+  * [Tap Map Icon](#map)
+  * [Tap Scoreboard Icon](#scoreboard)
+  * [Tap Scanned QRCode](#qrcodepage)
+
 
 
 ## Profile Page Screen 
@@ -54,6 +62,7 @@
 - **Requirements:**
 
 - **Actions:**
+[Back](main-screen)
 
 
 ## Scanner
@@ -65,7 +74,8 @@
 - **Requirements:**
 
 - **Actions:**
-
+[Scan Profile QRCode]()
+[Scan new normal QRCode]()
 
 ## Map
 <img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s7.PNG" height="580" width="320" >
