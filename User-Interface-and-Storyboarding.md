@@ -114,7 +114,7 @@
 
 - **Description:**
 
-- **Requirements:**
+- **Requirements:** 8
 
 - **Actions:**
 
