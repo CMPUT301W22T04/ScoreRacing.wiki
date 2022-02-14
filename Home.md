@@ -34,7 +34,7 @@
 
 
 
-| Score/Point | |
+| Score| |
 | --- | --- |
 | Calculated by Hasher | Hasher |
 
@@ -95,7 +95,7 @@
 
 | Scoreboard | |
 | --- | --- |
-| Show user ranking with highscore | Score/Point |
+| Show user ranking with highscore | Score|
 | Show username | User/Player |
 | Search username | Profile     |
 
