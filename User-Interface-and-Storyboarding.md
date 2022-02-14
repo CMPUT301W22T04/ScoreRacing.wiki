@@ -118,6 +118,7 @@
 
 
 - **Description:**
+When a new QRCode is scanned, the first person that scanned it has the right to name the page for this QRCode(required). They can also add location, image, and comment to the page(optional). If they do not wish to create the page, they can pressed exit and let the next player to scan this QRCode be the creator.
 
 - **Requirements:** 1, 8, 9, 24, 25, 26
 
