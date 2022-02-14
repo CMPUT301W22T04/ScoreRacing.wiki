@@ -54,7 +54,7 @@
 
 
 ## Profile Page Screen 
-<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG" height="580" width="320" >
+<img src="https://github.com/CMPUT301W22T04/ScoreRacing/blob/main/doc/wiki/s5.PNG" height="580">
 
 
 - **Description:**
