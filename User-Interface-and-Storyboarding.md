@@ -48,7 +48,7 @@ scan the login QRcode to login to an account.
 - **Description:**
 Show player's username, profile picture, score and scanned QRCodes. Access to scanner and map
 
-- **Requirements:**  2, 3, 5, 6, 10, 16
+- **Requirements:**  2, 3, 10, 16
 
 - **Actions:**
   * [Tap Profile](#profile-page-screen)
@@ -66,7 +66,7 @@ Show player's username, profile picture, score and scanned QRCodes. Access to sc
 - **Description:**
 Show all the details of an user's profile and allow user check their scanned codes(jump to Mainscreen).
 
-- **Requirements:** 7, 11, 15, 28
+- **Requirements:** 4, 5, 6, 7, 11, 15, 28
 
 - **Actions:**
 [Back](#main-screen)
@@ -171,7 +171,7 @@ Launch the image gallery for user to select the image that they want to upload f
 - **Description:**
 When the user tapped on the scanned QRCode in the list, they can choose to view the page of that QRCode, or remove that QRCode from their scanned list
 
-- **Requirements:**
+- **Requirements:** 3, 10
 
 - **Actions:**
 [Select](#qrcodepage), 
@@ -184,7 +184,7 @@ When the user tapped on the scanned QRCode in the list, they can choose to view 
 - **Description:**
 Prompt the user whether or not they want to switch the account when scanned the login QRCode
 
-- **Requirements:**
+- **Requirements:** 14
 
 - **Actions:**
 [Yes](#main-screen), 
